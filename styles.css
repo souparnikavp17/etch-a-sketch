@@ -1,0 +1,41 @@
+
+body{
+    background-color: cornsilk;
+}
+h1{
+    text-align: center;
+    color: rgb(0, 0, 0);
+    font-size: 36px;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+}
+.main{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 10px;
+}
+#btn{
+    text-align: center;
+    padding: 10px;
+    border-radius: 8px;
+    background-color: aliceblue;
+}
+.container{
+    border: 2px solid rgb(54, 53, 53);
+    height: 750px;
+    width:750px;
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    background-color: white;
+ 
+}
+
+.box{
+    box-sizing: border-box;
+    margin: 0;
+    border: 0.1px solid rgb(54, 54, 54);
+}
+
